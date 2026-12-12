@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first admitted parameter is four, with forward seeds one, three, and seven. The same recurrence applies to every larger admitted parameter.",
+      "clause": "greedy-construction",
+      "conclusion": "The prefix recurrence selects the least natural number above its head for which the test for a forbidden sum is false.",
+      "definitions": "The reversed seed list stores the largest entry first. Three nested membership tests with two strict inequalities enumerate exactly the sums of three distinct earlier entries.",
+      "dependencies": "List membership and decidable natural-number comparison encode the sum test, and the existence witness allows the least-witness operator to extend every prefix.",
+      "hypotheses": "The lower bound on the parameter makes all three seeds positive and strictly increasing in their forward order.",
+      "nonvacuity": "The witness from three times the list sum plus the head plus one is above the head and exceeds every possible sum of three list members.",
+      "quantifiers": "For every admitted parameter the recurrence chooses a new entry at every natural-number stage from the full finite prefix.",
+      "scope_and_credit": "This is the original greedy and strict construction in the introduction on page one of Van Berkel and Bosma’s paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three and five are excluded explicitly. Four is included, and all natural parameters from six onward are included.",
+      "clause": "parameter-scope",
+      "conclusion": "For every admitted parameter the complete packet asserts the three least values for the same greedy sequence.",
+      "definitions": "The parameter is the gap between the second and third seed, and the seeds are determined by that single parameter.",
+      "dependencies": "The scope comes from the exceptions in the final two lines of Conjecture Four on page three.",
+      "hypotheses": "The parameter is at least three and is distinct from both three and five, exactly as in the quantitative clause.",
+      "nonvacuity": "The parameter four satisfies all the premises, so the universal assertion has substantive content even at its smallest instance.",
+      "quantifiers": "The outer universal quantifier ranges over natural numbers and places all three hypotheses before the periodicity obligations.",
+      "scope_and_credit": "Van Berkel and Bosma attach both exceptions to the numerical clause, while their separately registered eventual-periodicity clause covers the whole family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the gap is between the first and second seeds. It corresponds to the gap at index one in the paper.",
+      "clause": "greedy-enumeration-and-differences",
+      "conclusion": "All the subsequent difference and entry-shift conditions concern this enumeration of the greedy range.",
+      "definitions": "Strict increase and exact equality of the range identify the ordered greedy terms. The difference at an index is the next term minus the term there.",
+      "dependencies": "The range condition uses the union of the seed list and all subsequent prefixes. Page two gives the one-based difference formula.",
+      "hypotheses": "The enumeration starts at index zero, and strict increase ensures the natural-number subtraction agrees with the ordinary difference.",
+      "nonvacuity": "The unbounded succession of least admissible entries produces an infinite increasing sequence, and each prefix contains only its actual entries.",
+      "quantifiers": "For each admitted parameter the target supplies one natural-indexed enumeration, and its range condition is checked at every natural value.",
+      "scope_and_credit": "The zero-based indexing preserves the authors’ preperiod length and does not change the objects studied in Conjecture Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is permitted as a competing onset. The claimed period is positive because the parameter is at least three.",
+      "clause": "least-gap-onset-and-period",
+      "conclusion": "The claimed onset and period are attained together and are lower bounds for their respective components of every admissible pair.",
+      "definitions": "The indexed gap is the difference between consecutive terms. A positive period works from an onset if it preserves each gap from that index onward.",
+      "dependencies": "The strict enumeration identifies the gaps of the actual greedy sequence. Page two specifies first differences and the convention of minimal lengths.",
+      "hypotheses": "The comparison assumes a positive competing period and that its gap equation holds from the competing onset.",
+      "nonvacuity": "The target requires a witness pair through the gap-period equation, so the minimality comparisons alone cannot satisfy this clause.",
+      "quantifiers": "For each admitted parameter the displayed onset and period work at every later index, and the bounds compare them with every admissible onset and positive period.",
+      "scope_and_credit": "The authors’ preperiod counts the gaps before the periodic part. Reindexing from one to zero keeps that count unchanged.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The value cutoff may depend on the shift. Taking cutoffs among naturals covers eventual statements on integers because a cutoff can always be raised to zero.",
+      "clause": "least-characteristic-shift",
+      "conclusion": "The claimed value shift is both attained and no larger than any positive shift that eventually preserves membership.",
+      "definitions": "Membership in the greedy range represents the characteristic sequence. The iff at a value and its translate is equality of their characteristic values.",
+      "dependencies": "Pages one and two identify ultimate periodicity with the characteristic sequence and its modulus with the length of its period.",
+      "hypotheses": "The claimed shift is positive on the admitted domain, and the competing shift is required to be positive explicitly.",
+      "nonvacuity": "The existence of the cutoff is required separately from the lower bound, and membership is taken from the infinite greedy range.",
+      "quantifiers": "The claimed shift has a cutoff. Every competing positive shift with some cutoff must satisfy the least-shift bound.",
+      "scope_and_credit": "This is the modulus in Van Berkel and Bosma’s quantitative clause. The later classification supplies a refutation, credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At four the printed triple is seven, four, thirty-one. The leading factor of eight and the subtraction of one are exactly as printed.",
+      "clause": "printed-triple",
+      "conclusion": "The target substitutes the three printed values into the existence, minimality, and shift conditions of the single numerical assertion.",
+      "definitions": "The coordinates are the least first-difference onset, the least positive gap period, and the least positive eventual characteristic shift, in that order.",
+      "dependencies": "The first two pages supply the meaning and minimality of the three quantities. Page three gives the actual numerical expressions.",
+      "hypotheses": "The parameter starts at three with three and five excluded. This gives the same domain for all three coordinates.",
+      "nonvacuity": "The target demands attainable values through the gap equation and eventual membership condition, together with the lower bounds.",
+      "quantifiers": "The three displayed expressions are assigned for every natural parameter in the numerical clause of the conjecture.",
+      "scope_and_credit": "The paper supplies the conjectured values. The later Trureturing classification is credited for giving the counterexample at four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The inequality includes the onset itself, the index of the first entry after the preperiod of length given by the conjecture.",
+      "clause": "entry-shift",
+      "conclusion": "One complete gap cycle raises the entry value by the stated modulus, as expressed by the paper’s repeated residue blocks.",
+      "definitions": "Advancing one period in the ordered tail shifts its index by the period length and increases its value by the characteristic modulus.",
+      "dependencies": "Page two describes the tail by increasing entries in each block, translated by successive multiples of the modulus.",
+      "hypotheses": "The equation uses the increasing enumeration of the full range, the claimed gap onset and period, and the claimed characteristic shift.",
+      "nonvacuity": "The equality applies on an infinite tail and relates the period in entry indices to the modulus measured on entry values.",
+      "quantifiers": "Every entry index at or after the claimed least gap onset is required to obey the entry-shift equation.",
+      "scope_and_credit": "The entry equation expresses the original block interpretation of the same quantitative claim by Van Berkel and Bosma.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e203b9a8597b8d66ddcb9f39154baed4f0ee59a381d965491c5a836e2bf8da29",
+  "repository": "lean4human/L4H-20261212-010321-BE32-ExactPeriodsOfBoundaryGreedyThreeSumfreeSequences",
+  "reviewer_operation": "site-review-lXG33PDljUaiguQBPzBuALldKmX0yFDFYYTzGjqZjqE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second clause on page three, together with the conventions on pages one and two, fixes all three least parameters with both exceptions. The reviewed Lean target preserves the strict greedy construction, zero-based gap indexing, existence and minimality in both senses of periodicity, and the matching jump in the ordered tail. Each provision is anchored to the same frozen manuscript and Lean source. The previously registered first clause asserts unrestricted existence of an eventual shift for this family and has its own proof receipt.",
+  "source_digest": "59d245179701b07e9ec83535577d8304e8683cc9bffc3ca6ec0ef189e14cfb97",
+  "target_id": "proposition"
+}

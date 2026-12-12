@@ -24,6 +24,30 @@
           "value": "前两个初值之和恰好等于第二个与第三个初值之差，这正是定理 20 的适用条件之外的边界情形。最早的一阶差分周期起点、最小差分周期和最小特征平移量精确描述了尾部的重复方式。"
         }
       },
+      "review": {
+        "boundary_cases": "The printed exceptions three and five are excluded. The included case four is the smallest instance. Periods and shifts compared for minimality must be positive, and onsets may equal zero.",
+        "correspondence": {
+          "conclusion": "The proposed minima are the parameter plus three, the parameter itself, and eight times the parameter minus one, with the corresponding entry shift along the repeated tail.",
+          "correspondence": "The reversed finite prefix implements least admissible extension. The increasing enumeration and two periodicity predicates express the two kinds of repetition, with attained lower bounds expressing minimality.",
+          "definitions": "Pages one and two specify strict greedy extension, the characteristic sequence, first differences, and the convention that periods and preperiods are least.",
+          "hypotheses": "The natural parameter is at least three with three and five excluded, and the three positive seeds increase in the stated order.",
+          "reviewer": "site-review-lXG33PDljUaiguQBPzBuALldKmX0yFDFYYTzGjqZjqE",
+          "scope": "The result under review is the numerical clause explicitly proposed by Van Berkel and Bosma. The separate eventual-periodicity clause is registered under its own problem identifier.",
+          "source_statement": "Section One on printed page three of version two states the numerical clause of Conjecture Four after the eventual-periodicity assertion."
+        },
+        "dependencies": "The mathematical definitions are in the first two pages of the source. The frozen Lean target constructs the range using Mathlib, and the cited classification supplies the separate disproof.",
+        "domains": "Parameters, entries, indices, periods, and cutoffs are natural numbers. The claims about eventual membership on integer values have the same meaning after raising the cutoff to zero or above.",
+        "evidence": {
+          "audit_sha256": "cf387bbb76de5078fe4c36c9f75a6959bc97aac772ad0103242220bdb996a31e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e203b9a8597b8d66ddcb9f39154baed4f0ee59a381d965491c5a836e2bf8da29"
+        },
+        "nonvacuity": "The parameter domain includes four and every natural number from six onward. The greedy construction has a least admissible extension at each stage, and the target requires both kinds of repetition to occur.",
+        "preparer": "site-publication-72ce1833c1076d5f6bc8d0edc15d7a0190f3368b",
+        "reviewer": "site-review-lXG33PDljUaiguQBPzBuALldKmX0yFDFYYTzGjqZjqE",
+        "source_sha256": "59d245179701b07e9ec83535577d8304e8683cc9bffc3ca6ec0ef189e14cfb97",
+        "target_digest": "517fb72cf4dd04dcaef104daaa9cf2057d38d9260a7e573761f51962067f44d8"
+      },
       "source": {
         "authors": [
           "Daan van Berkel",
@@ -35,7 +59,7 @@
         "revision": "72ce1833c1076d5f6bc8d0edc15d7a0190f3368b",
         "sha256": "59d245179701b07e9ec83535577d8304e8683cc9bffc3ca6ec0ef189e14cfb97"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "517fb72cf4dd04dcaef104daaa9cf2057d38d9260a7e573761f51962067f44d8"
     }
   }
