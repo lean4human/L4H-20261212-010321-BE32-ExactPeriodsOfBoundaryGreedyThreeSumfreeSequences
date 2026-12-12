@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-010321-BE32-ExactPeriodsOfBoundaryGreedyThreeSumfreeSequences",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a natural number $d\\ge 3$, let $S=S_{1,d-1,2d-1}$ be the increasing sequence with these three seeds. Each subsequent term is the least integer greater than the preceding term that cannot be written as the sum of three distinct earlier terms.\n\nIndex the terms as $s_0,s_1,\\ldots$ and let $D_i=s_{i+1}-s_i$. A positive integer $P$ is a period of the first differences from index $K$ if $D_{i+P}=D_i$ for every $i\\ge K$. Let $k$ be the least such onset and $p$ the least such positive period. Let $m$ be the least positive shift for which there exists a cutoff $N$ with $n\\in S\\iff n+m\\in S$ for every $n\\ge N$.\n\nThe quantitative clause of Conjecture Four asserts that for every $d\\ge 3$ with $d\\notin\\{3,5\\}$, all three least parameters exist and satisfy\n\\[\n(k,p,m)=(d+3,d,8d-1).\n\\]\nWith these parameters the periodic tail satisfies $s_{i+p}=s_i+m$ for every $i\\ge k$.",
+          "title": "Van Berkel and Bosma’s conjectured exact periods for a greedy three-sumfree family",
+          "value": "The sum of the first two seeds equals the gap between the second and third seeds. This is the boundary just outside Theorem Twenty. The least gap onset, gap period, and characteristic shift describe precisely how the tail repeats."
+        },
+        "zh": {
+          "statement": "对自然数 $d\\ge 3$，令 $S=S_{1,d-1,2d-1}$ 为以这三项为初值的递增数列。其后每一项取大于前一项且不能写成三个互异已出现项之和的最小整数。\n\n以 $s_0,s_1,\\ldots$ 表示数列各项，记 $D_i=s_{i+1}-s_i$。若对每个 $i\\ge K$ 都有 $D_{i+P}=D_i$，则正整数 $P$ 是从下标 $K$ 起的一阶差分周期。令 $k$ 为最早的此类起始下标，$p$ 为最小的此类正周期。令 $m$ 为最小的正平移量，使得存在阈值 $N$，对每个 $n\\ge N$ 都有 $n\\in S\\iff n+m\\in S$。\n\n猜想 4 的定量分句断言，对每个满足 $d\\ge 3$ 且 $d\\notin\\{3,5\\}$ 的自然数 $d$，这三个最小参数均存在，并且\n\\[\n(k,p,m)=(d+3,d,8d-1).\n\\]\n周期尾部满足对每个 $i\\ge k$ 都有 $s_{i+p}=s_i+m$。",
+          "title": "范贝尔克尔与博斯马关于一族贪心三项无和数列精确周期参数的猜想",
+          "value": "前两个初值之和恰好等于第二个与第三个初值之差，这正是定理 20 的适用条件之外的边界情形。最早的一阶差分周期起点、最小差分周期和最小特征平移量精确描述了尾部的重复方式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Daan van Berkel",
+          "Wieb Bosma"
+        ],
+        "locator": "The second clause of Conjecture Four in Section One on page 3. Pages 1 and 2 define the greedy rule, characteristic sequence, first differences, and minimal periods.",
+        "path": "README.md",
+        "prior_credit": "Daan van Berkel and Wieb Bosma proposed the numerical parameters. The Trureturing boundary classification refutes the universal claim. At parameter four the least gap onset is seven, the least gap period is three, and the least characteristic modulus is twenty-seven. Every positive eventual characteristic shift is a multiple of twenty-seven, which excludes the conjectured shift of thirty-one.",
+        "revision": "72ce1833c1076d5f6bc8d0edc15d7a0190f3368b",
+        "sha256": "59d245179701b07e9ec83535577d8304e8683cc9bffc3ca6ec0ef189e14cfb97"
+      },
+      "state": "preparing",
+      "target_digest": "517fb72cf4dd04dcaef104daaa9cf2057d38d9260a7e573761f51962067f44d8"
+    }
+  }
 }
